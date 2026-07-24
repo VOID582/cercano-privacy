@@ -1,6 +1,285 @@
-# Términos y Condiciones de Cercano / Cercano Terms and Conditions
+# Cercano Terms and Conditions / Términos y Condiciones de Cercano
 
-*Ver también: [Política de Privacidad / Privacy Policy](../privacy-policy/)*
+*See also: [Privacy Policy / Política de Privacidad](../privacy-policy/)*
+
+---
+
+## English
+
+**Last updated: July 24, 2026**
+
+### 1. Acceptance of terms
+
+Welcome to Cercano ("the App", "the Service"). These Terms and Conditions ("the Terms") form a
+legal agreement between you ("the User", "you") and the developer of Cercano, operating under the
+trade name **Swisdom Studio** ("we", "the Developer"). By downloading, installing, accessing, or
+using Cercano in any way, you acknowledge that you have read, understood, and agreed to be bound by
+these Terms, as well as by the [Cercano Privacy Policy](../privacy-policy/), which is incorporated
+here by reference. If you do not agree with any part of these Terms, you must refrain from
+installing or using the App.
+
+These Terms apply to all versions of Cercano distributed through the Google Play Store, as well as
+any update, patch, or new feature the Developer may release in the future, unless such an update
+comes with additional, specific terms of its own.
+
+### 2. Description of the service
+
+Cercano is an Android mobile application designed as a personal relationship agenda: a tool that
+helps the User remember and maintain contact with the people who matter to them, through the
+definition of contact cadences, daily reminders, and manual logging of interactions. Cercano is
+built on a **local-first** design principle: the app works fully offline, does not require creating
+a user account, and stores all data entered by the User exclusively on that User's device, encrypted
+at rest. The Developer does not operate its own user-data storage servers and has no visibility,
+access, or technical means to view the content the User enters into the App.
+
+The Service is offered in two tiers: a free tier with core functionality, and a paid subscription
+tier ("Cercano Pro") that unlocks additional features, as described in Section 6 of these Terms.
+
+### 3. Eligibility
+
+By using Cercano you represent and warrant that: (a) you are at least 13 years old, or the minimum
+age required by applicable law in your jurisdiction to consent to the use of mobile applications
+and digital services without guardian supervision; (b) if you are a minor under the law of your
+country but above the minimum age stated above, you have the consent of a parent or legal guardian
+to use the App and, where applicable, to make in-app purchases; and (c) you have the legal capacity
+to accept these Terms and, if making a purchase, to enter into a subscription contract through
+Google Play Billing. The Developer reserves the right to request reasonable age verification and to
+restrict access to the Service for anyone who does not meet these requirements.
+
+### 4. Account, data, and user content
+
+Cercano does not require registration or the creation of a Developer-owned account: access to the
+App happens directly through the User's Android operating system. As a result, there is no
+"Sign in with Google" or any other Developer-owned authentication mechanism; the only interaction
+with a Google account occurs, for those who choose to subscribe, at the moment of purchase through
+Google Play Billing, handled entirely by Google.
+
+All content the User enters into the App — including, without limitation, names, photos, notes,
+special dates, contact cadences, links between people, and any other personal data about third
+parties the User chooses to record ("User Content") — is and remains the exclusive property of the
+User. The Developer claims and exercises no ownership right, commercial exploitation license, or
+access right over User Content, since such content never leaves the device unless the User
+themselves chooses to export or back it up using the features the App provides.
+
+The User is solely responsible for: (a) the legality, accuracy, and appropriateness of the User
+Content they enter, including compliance with any applicable data-protection regulation governing
+third-party personal data when recording information about other people (family, friends, contacts)
+within the App; (b) keeping their device and any encryption passphrase used to protect their
+backups confidential; and (c) periodically backing up their User Content through the export/backup
+features provided by the App.
+
+### 5. Backups, exports, and limitation of liability for data loss
+
+Cercano provides on-demand backup and export features, end-to-end encrypted with a passphrase known
+and controlled solely by the User. The Developer does not store, cannot access, and cannot recover
+that encryption passphrase under any circumstance. Accordingly, the User expressly acknowledges and
+agrees that:
+
+- If the User loses or forgets a backup's encryption passphrase, that backup will become
+  permanently inaccessible, with no possibility of recovery by the Developer.
+- If the User uninstalls the App, loses, damages, or factory-resets their device without having
+  previously created a backup, the User Content stored only on that device may be irretrievably
+  lost.
+- The Developer does not guarantee the integrity, availability, or recoverability of User Content
+  beyond the backup features the App itself provides, and will not be liable, to the maximum extent
+  permitted by applicable law, for any data loss resulting from the use, misuse, uninstallation, or
+  failure of the User's device.
+
+The User is strongly encouraged to create periodic backups and to store the corresponding
+encryption passphrase in a safe place, independent of the device.
+
+### 6. Subscriptions, pricing, and payments ("Cercano Pro")
+
+**6.1 Overview.** Cercano offers an optional paid subscription, called "Cercano Pro", that unlocks
+additional functionality beyond the free version of the App. The subscription is offered in monthly
+and/or annual tiers, whose exact price, currency, and billing period are shown clearly within the
+App, on the subscription screen, before the User confirms any purchase. Prices may vary by country
+or region based on purchasing-power-parity adjustments and local currency conversions applied by
+Google Play.
+
+**6.2 Payment processing.** All subscription purchases and renewals are processed exclusively
+through **Google Play Billing**, using the Google account already configured on the User's device.
+The Developer never receives, processes, or stores the User's card, bank, or other financial
+information: that information is handled entirely by Google, under its own terms and policies. For
+the technical management of the entitlement associated with the subscription, the Developer uses
+the third-party service **RevenueCat**, which processes only an anonymous transaction identifier,
+without access to User Content or to personally identifiable data beyond what is strictly necessary
+to validate the subscription.
+
+**6.3 Auto-renewal and cancellation.** Unless expressly stated otherwise on the purchase screen,
+Cercano Pro subscriptions renew automatically at the end of each period (monthly or annual, as
+applicable), and the corresponding amount will be charged automatically to the payment method
+linked to the User's Google account, unless the User cancels before the renewal date. The User may
+cancel their subscription at any time through Google Play's subscription settings (Google Play
+Store → menu → Payments & subscriptions → Subscriptions); cancellation prevents future charges but
+does not automatically entitle the User to a refund for the period already in progress. If the App
+ever offers a free trial period, its specific conditions (duration, payment-method requirement, and
+the consequences of not cancelling before it ends) will be shown clearly and unambiguously before
+the User agrees to start that trial.
+
+**6.4 Refunds.** Refund requests are handled according to Google Play's policies in effect at any
+given time, and not directly by the Developer, since the Developer has no access to the User's
+billing data. The User may request a refund through Google Play following the procedure Google
+makes available for that purpose. Notwithstanding the foregoing, to the extent applicable consumer
+protection law (including, without limitation, Mexican consumer protection law) grants the User
+non-waivable cancellation or refund rights, such rights will prevail over any conflicting provision
+of these Terms.
+
+**6.5 Price changes.** The Developer reserves the right to change the price of the Cercano Pro
+subscription in the future. Any price change will be communicated to the User with reasonable
+advance notice through the mechanisms Google Play provides for that purpose, and will not affect
+already-paid subscription periods; the new price will only apply starting with the next renewal,
+unless the User chooses to cancel before it occurs.
+
+**6.6 Dunning and grace periods.** If a renewal charge cannot be processed successfully (for
+example, due to an expired payment method or insufficient funds), Google Play and RevenueCat may
+apply automatic retry attempts and/or a grace period during which the User may temporarily retain
+access to Cercano Pro features, in accordance with those providers' standard policies, without this
+implying any additional obligation on the Developer to guarantee such access beyond what those
+providers determine.
+
+### 7. License to use
+
+Subject to your compliance with these Terms, the Developer grants you a limited, non-exclusive,
+non-transferable, revocable, personal license to download, install, and use Cercano solely for your
+personal, non-commercial use, on devices you own or lawfully control, and only in the manner
+permitted by these Terms and by Google Play's policies. This license does not include, and the User
+expressly agrees not to engage in, any of the following: (a) decompiling, reverse engineering,
+disassembling, or otherwise attempting to derive the App's source code, except to the extent such a
+restriction is expressly prohibited by applicable law; (b) modifying, adapting, translating, or
+creating derivative works based on the App; (c) renting, leasing, lending, selling, redistributing,
+or sublicensing the App; (d) removing, obscuring, or altering any proprietary notice appearing in
+the App; or (e) using the App in any way that violates applicable law, third-party rights, or
+Google Play's policies in effect.
+
+### 8. Intellectual property
+
+The "Cercano" name, the "Swisdom Studio" trade name, logos, icons, interface elements, text, and
+generally all original source code, design, and content of the App (expressly excluding User
+Content, as defined in Section 4) are the property of the Developer or its licensors, and are
+protected by applicable Mexican and international intellectual property laws, including copyright
+and, where applicable, registered or pending trademarks. Nothing in these Terms shall be construed
+as an assignment, transfer, or license of such rights other than the limited use license described
+in Section 7.
+
+### 9. Acceptable use
+
+The User agrees to use Cercano responsibly and in accordance with the law. Without limiting the
+foregoing, the User agrees not to use the App to: (a) store, process, or distribute unlawful,
+defamatory content, or content that infringes third-party rights; (b) attempt to bypass, circumvent,
+or compromise the App's encryption, security, or access-control mechanisms; (c) use the App for
+harassment, non-consensual surveillance, or any other purpose that violates the privacy rights of
+the people whose data the User records in the App; or (d) interfere in any way with the normal
+operation of the App or of Google Play's distribution infrastructure.
+
+### 10. Service availability and changes
+
+Given its local-first design, most of Cercano's functionality operates without an internet
+connection. However, certain features — notably subscription validation through Google Play Billing
+and RevenueCat — require occasional connectivity. The Developer does not guarantee that the Service
+will be available uninterrupted, error-free, or compatible with every device or Android version, and
+reserves the right to modify, update, suspend, or discontinue the App, in whole or in part, at any
+time, with or without prior notice, without any resulting liability to the User, except with respect
+to already-paid active subscriptions, for which the Developer will make reasonable efforts to
+provide advance notice and, where applicable, to facilitate export of User Content before
+discontinuing the Service.
+
+### 11. Changes to these Terms
+
+The Developer may modify these Terms at any time, to reflect changes in the App's functionality, in
+applicable law, or for any other legitimate reason. In the event of material changes, the Developer
+will make reasonable efforts to inform the User through reasonable means (for example, an in-app
+notice or a notice on the App's Google Play listing). Continued use of Cercano after a revised
+version of these Terms takes effect constitutes the User's acceptance of those changes. The User is
+encouraged to periodically review this page to stay informed.
+
+### 12. Termination
+
+The User may stop using Cercano and remove the App from their device at any time, with no need to
+notify the Developer, since there is no account to close. Upon uninstalling the App, User Content
+stored locally on the device will be removed following the standard behavior of the Android
+operating system for app uninstallation, unless the User has previously created an external backup.
+The Developer reserves the right to suspend or restrict a User's access to specific App features in
+the event of a serious or repeated breach of these Terms, in particular of Section 9 (Acceptable
+use).
+
+### 13. Disclaimer of warranties
+
+To the maximum extent permitted by applicable law, Cercano is provided "as is" and "as available",
+without warranties of any kind, whether express, implied, or statutory, including, without
+limitation, implied warranties of merchantability, fitness for a particular purpose, non-
+infringement, or accuracy of operation. The Developer does not warrant that the App will be free of
+errors, interruptions, or vulnerabilities, or that it will meet the User's particular expectations.
+Nothing in this section is intended to exclude or limit any warranty or right that, under Mexican
+consumer protection law or other applicable law, cannot be validly excluded or limited.
+
+### 14. Limitation of liability
+
+To the maximum extent permitted by applicable law, the Developer will not be liable to the User for
+indirect, incidental, special, consequential, or punitive damages, or for lost profits, data loss
+(beyond what is addressed in Section 5), loss of business opportunities, or similar damages, arising
+from the use or inability to use the App, even if the Developer has been advised of the possibility
+of such damages. In no event will the Developer's total liability to the User arising out of these
+Terms or the use of the App exceed the amount actually paid by the User to the Developer as
+subscription fees during the twelve (12) months preceding the event giving rise to the claim, or one
+hundred US dollars (USD $100.00), whichever is less. This limitation will not apply to the extent
+applicable law does not permit its exclusion, including cases of willful misconduct, gross
+negligence, or bodily harm, for which nothing in these Terms limits the Developer's liability.
+
+### 15. Indemnification
+
+The User agrees to indemnify, defend, and hold harmless the Developer, its collaborators, and
+suppliers, from and against any claim, demand, damage, loss, or expense (including reasonable legal
+fees) arising from: (a) the User's breach of these Terms; (b) the User Content entered into the App,
+including third-party claims relating to that third party's personal data recorded by the User
+without appropriate consent; or (c) the User's misuse of the App in violation of applicable law or
+third-party rights.
+
+### 16. Third-party services
+
+Cercano integrates certain third-party services for specific functions, in particular
+**Google Play Billing** (payment processing) and **RevenueCat** (technical subscription-entitlement
+management). Use of these services is additionally subject to each provider's own terms and privacy
+policies, which the Developer recommends the User review: Google Play
+(<https://play.google/intl/en/play-terms/>) and RevenueCat
+(<https://www.revenuecat.com/privacy>). The Developer does not control and is not responsible for
+the practices, availability, or policy changes of these third parties.
+
+### 17. Minors and third-party content
+
+Cercano is not specifically directed at minors and is not designed to collect information about
+minors beyond what the User — being an adult, or having the appropriate consent under Section 3 —
+voluntarily chooses to enter about third parties (for example, a minor child's or relative's
+birthday, as part of User Content). The User is responsible for having an appropriate legal basis
+to enter such information under the data-protection regulations applicable in their jurisdiction.
+
+### 18. Governing law and jurisdiction
+
+These Terms are governed by and construed in accordance with the laws of the United Mexican States,
+without prejudice to any non-waivable consumer-protection rules that, under applicable
+conflict-of-laws principles, may apply in the User's country of habitual residence when the User
+qualifies as a consumer under that country's law. Any dispute arising in connection with these
+Terms that cannot be resolved amicably between the parties will be submitted to the competent courts
+of Mexico, without prejudice to the right of a User who is a consumer residing in Mexico to seek
+resolution of consumer disputes before the Federal Consumer Protection Agency (Procuraduría Federal
+del Consumidor, PROFECO), in accordance with Mexico's Federal Consumer Protection Law.
+
+### 19. Severability
+
+If any provision of these Terms is held invalid, illegal, or unenforceable by a competent court,
+that provision will be deemed severed from the remainder of these Terms, without affecting the
+validity and enforceability of the remaining provisions, which will remain in full force and effect.
+
+### 20. Entire agreement
+
+These Terms, together with the Cercano Privacy Policy, constitute the entire agreement between the
+User and the Developer regarding use of the App, and supersede any prior agreement or understanding,
+oral or written, relating to that subject matter.
+
+### 21. Contact
+
+For any question, comment, or request related to these Terms, you can write to:
+**swisdomgames@gmail.com**
 
 ---
 
@@ -302,283 +581,4 @@ entendimiento previo, oral o escrito, relativo a dicho objeto.
 ### 21. Contacto
 
 Para cualquier pregunta, comentario o solicitud relacionada con estos Términos, puedes escribir a:
-**swisdomgames@gmail.com**
-
----
-
-## English
-
-**Last updated: July 24, 2026**
-
-### 1. Acceptance of terms
-
-Welcome to Cercano ("the App", "the Service"). These Terms and Conditions ("the Terms") form a
-legal agreement between you ("the User", "you") and the developer of Cercano, operating under the
-trade name **Swisdom Studio** ("we", "the Developer"). By downloading, installing, accessing, or
-using Cercano in any way, you acknowledge that you have read, understood, and agreed to be bound by
-these Terms, as well as by the [Cercano Privacy Policy](../privacy-policy/), which is incorporated
-here by reference. If you do not agree with any part of these Terms, you must refrain from
-installing or using the App.
-
-These Terms apply to all versions of Cercano distributed through the Google Play Store, as well as
-any update, patch, or new feature the Developer may release in the future, unless such an update
-comes with additional, specific terms of its own.
-
-### 2. Description of the service
-
-Cercano is an Android mobile application designed as a personal relationship agenda: a tool that
-helps the User remember and maintain contact with the people who matter to them, through the
-definition of contact cadences, daily reminders, and manual logging of interactions. Cercano is
-built on a **local-first** design principle: the app works fully offline, does not require creating
-a user account, and stores all data entered by the User exclusively on that User's device, encrypted
-at rest. The Developer does not operate its own user-data storage servers and has no visibility,
-access, or technical means to view the content the User enters into the App.
-
-The Service is offered in two tiers: a free tier with core functionality, and a paid subscription
-tier ("Cercano Pro") that unlocks additional features, as described in Section 6 of these Terms.
-
-### 3. Eligibility
-
-By using Cercano you represent and warrant that: (a) you are at least 13 years old, or the minimum
-age required by applicable law in your jurisdiction to consent to the use of mobile applications
-and digital services without guardian supervision; (b) if you are a minor under the law of your
-country but above the minimum age stated above, you have the consent of a parent or legal guardian
-to use the App and, where applicable, to make in-app purchases; and (c) you have the legal capacity
-to accept these Terms and, if making a purchase, to enter into a subscription contract through
-Google Play Billing. The Developer reserves the right to request reasonable age verification and to
-restrict access to the Service for anyone who does not meet these requirements.
-
-### 4. Account, data, and user content
-
-Cercano does not require registration or the creation of a Developer-owned account: access to the
-App happens directly through the User's Android operating system. As a result, there is no
-"Sign in with Google" or any other Developer-owned authentication mechanism; the only interaction
-with a Google account occurs, for those who choose to subscribe, at the moment of purchase through
-Google Play Billing, handled entirely by Google.
-
-All content the User enters into the App — including, without limitation, names, photos, notes,
-special dates, contact cadences, links between people, and any other personal data about third
-parties the User chooses to record ("User Content") — is and remains the exclusive property of the
-User. The Developer claims and exercises no ownership right, commercial exploitation license, or
-access right over User Content, since such content never leaves the device unless the User
-themselves chooses to export or back it up using the features the App provides.
-
-The User is solely responsible for: (a) the legality, accuracy, and appropriateness of the User
-Content they enter, including compliance with any applicable data-protection regulation governing
-third-party personal data when recording information about other people (family, friends, contacts)
-within the App; (b) keeping their device and any encryption passphrase used to protect their
-backups confidential; and (c) periodically backing up their User Content through the export/backup
-features provided by the App.
-
-### 5. Backups, exports, and limitation of liability for data loss
-
-Cercano provides on-demand backup and export features, end-to-end encrypted with a passphrase known
-and controlled solely by the User. The Developer does not store, cannot access, and cannot recover
-that encryption passphrase under any circumstance. Accordingly, the User expressly acknowledges and
-agrees that:
-
-- If the User loses or forgets a backup's encryption passphrase, that backup will become
-  permanently inaccessible, with no possibility of recovery by the Developer.
-- If the User uninstalls the App, loses, damages, or factory-resets their device without having
-  previously created a backup, the User Content stored only on that device may be irretrievably
-  lost.
-- The Developer does not guarantee the integrity, availability, or recoverability of User Content
-  beyond the backup features the App itself provides, and will not be liable, to the maximum extent
-  permitted by applicable law, for any data loss resulting from the use, misuse, uninstallation, or
-  failure of the User's device.
-
-The User is strongly encouraged to create periodic backups and to store the corresponding
-encryption passphrase in a safe place, independent of the device.
-
-### 6. Subscriptions, pricing, and payments ("Cercano Pro")
-
-**6.1 Overview.** Cercano offers an optional paid subscription, called "Cercano Pro", that unlocks
-additional functionality beyond the free version of the App. The subscription is offered in monthly
-and/or annual tiers, whose exact price, currency, and billing period are shown clearly within the
-App, on the subscription screen, before the User confirms any purchase. Prices may vary by country
-or region based on purchasing-power-parity adjustments and local currency conversions applied by
-Google Play.
-
-**6.2 Payment processing.** All subscription purchases and renewals are processed exclusively
-through **Google Play Billing**, using the Google account already configured on the User's device.
-The Developer never receives, processes, or stores the User's card, bank, or other financial
-information: that information is handled entirely by Google, under its own terms and policies. For
-the technical management of the entitlement associated with the subscription, the Developer uses
-the third-party service **RevenueCat**, which processes only an anonymous transaction identifier,
-without access to User Content or to personally identifiable data beyond what is strictly necessary
-to validate the subscription.
-
-**6.3 Auto-renewal and cancellation.** Unless expressly stated otherwise on the purchase screen,
-Cercano Pro subscriptions renew automatically at the end of each period (monthly or annual, as
-applicable), and the corresponding amount will be charged automatically to the payment method
-linked to the User's Google account, unless the User cancels before the renewal date. The User may
-cancel their subscription at any time through Google Play's subscription settings (Google Play
-Store → menu → Payments & subscriptions → Subscriptions); cancellation prevents future charges but
-does not automatically entitle the User to a refund for the period already in progress. If the App
-ever offers a free trial period, its specific conditions (duration, payment-method requirement, and
-the consequences of not cancelling before it ends) will be shown clearly and unambiguously before
-the User agrees to start that trial.
-
-**6.4 Refunds.** Refund requests are handled according to Google Play's policies in effect at any
-given time, and not directly by the Developer, since the Developer has no access to the User's
-billing data. The User may request a refund through Google Play following the procedure Google
-makes available for that purpose. Notwithstanding the foregoing, to the extent applicable consumer
-protection law (including, without limitation, Mexican consumer protection law) grants the User
-non-waivable cancellation or refund rights, such rights will prevail over any conflicting provision
-of these Terms.
-
-**6.5 Price changes.** The Developer reserves the right to change the price of the Cercano Pro
-subscription in the future. Any price change will be communicated to the User with reasonable
-advance notice through the mechanisms Google Play provides for that purpose, and will not affect
-already-paid subscription periods; the new price will only apply starting with the next renewal,
-unless the User chooses to cancel before it occurs.
-
-**6.6 Dunning and grace periods.** If a renewal charge cannot be processed successfully (for
-example, due to an expired payment method or insufficient funds), Google Play and RevenueCat may
-apply automatic retry attempts and/or a grace period during which the User may temporarily retain
-access to Cercano Pro features, in accordance with those providers' standard policies, without this
-implying any additional obligation on the Developer to guarantee such access beyond what those
-providers determine.
-
-### 7. License to use
-
-Subject to your compliance with these Terms, the Developer grants you a limited, non-exclusive,
-non-transferable, revocable, personal license to download, install, and use Cercano solely for your
-personal, non-commercial use, on devices you own or lawfully control, and only in the manner
-permitted by these Terms and by Google Play's policies. This license does not include, and the User
-expressly agrees not to engage in, any of the following: (a) decompiling, reverse engineering,
-disassembling, or otherwise attempting to derive the App's source code, except to the extent such a
-restriction is expressly prohibited by applicable law; (b) modifying, adapting, translating, or
-creating derivative works based on the App; (c) renting, leasing, lending, selling, redistributing,
-or sublicensing the App; (d) removing, obscuring, or altering any proprietary notice appearing in
-the App; or (e) using the App in any way that violates applicable law, third-party rights, or
-Google Play's policies in effect.
-
-### 8. Intellectual property
-
-The "Cercano" name, the "Swisdom Studio" trade name, logos, icons, interface elements, text, and
-generally all original source code, design, and content of the App (expressly excluding User
-Content, as defined in Section 4) are the property of the Developer or its licensors, and are
-protected by applicable Mexican and international intellectual property laws, including copyright
-and, where applicable, registered or pending trademarks. Nothing in these Terms shall be construed
-as an assignment, transfer, or license of such rights other than the limited use license described
-in Section 7.
-
-### 9. Acceptable use
-
-The User agrees to use Cercano responsibly and in accordance with the law. Without limiting the
-foregoing, the User agrees not to use the App to: (a) store, process, or distribute unlawful,
-defamatory content, or content that infringes third-party rights; (b) attempt to bypass, circumvent,
-or compromise the App's encryption, security, or access-control mechanisms; (c) use the App for
-harassment, non-consensual surveillance, or any other purpose that violates the privacy rights of
-the people whose data the User records in the App; or (d) interfere in any way with the normal
-operation of the App or of Google Play's distribution infrastructure.
-
-### 10. Service availability and changes
-
-Given its local-first design, most of Cercano's functionality operates without an internet
-connection. However, certain features — notably subscription validation through Google Play Billing
-and RevenueCat — require occasional connectivity. The Developer does not guarantee that the Service
-will be available uninterrupted, error-free, or compatible with every device or Android version, and
-reserves the right to modify, update, suspend, or discontinue the App, in whole or in part, at any
-time, with or without prior notice, without any resulting liability to the User, except with respect
-to already-paid active subscriptions, for which the Developer will make reasonable efforts to
-provide advance notice and, where applicable, to facilitate export of User Content before
-discontinuing the Service.
-
-### 11. Changes to these Terms
-
-The Developer may modify these Terms at any time, to reflect changes in the App's functionality, in
-applicable law, or for any other legitimate reason. In the event of material changes, the Developer
-will make reasonable efforts to inform the User through reasonable means (for example, an in-app
-notice or a notice on the App's Google Play listing). Continued use of Cercano after a revised
-version of these Terms takes effect constitutes the User's acceptance of those changes. The User is
-encouraged to periodically review this page to stay informed.
-
-### 12. Termination
-
-The User may stop using Cercano and remove the App from their device at any time, with no need to
-notify the Developer, since there is no account to close. Upon uninstalling the App, User Content
-stored locally on the device will be removed following the standard behavior of the Android
-operating system for app uninstallation, unless the User has previously created an external backup.
-The Developer reserves the right to suspend or restrict a User's access to specific App features in
-the event of a serious or repeated breach of these Terms, in particular of Section 9 (Acceptable
-use).
-
-### 13. Disclaimer of warranties
-
-To the maximum extent permitted by applicable law, Cercano is provided "as is" and "as available",
-without warranties of any kind, whether express, implied, or statutory, including, without
-limitation, implied warranties of merchantability, fitness for a particular purpose, non-
-infringement, or accuracy of operation. The Developer does not warrant that the App will be free of
-errors, interruptions, or vulnerabilities, or that it will meet the User's particular expectations.
-Nothing in this section is intended to exclude or limit any warranty or right that, under Mexican
-consumer protection law or other applicable law, cannot be validly excluded or limited.
-
-### 14. Limitation of liability
-
-To the maximum extent permitted by applicable law, the Developer will not be liable to the User for
-indirect, incidental, special, consequential, or punitive damages, or for lost profits, data loss
-(beyond what is addressed in Section 5), loss of business opportunities, or similar damages, arising
-from the use or inability to use the App, even if the Developer has been advised of the possibility
-of such damages. In no event will the Developer's total liability to the User arising out of these
-Terms or the use of the App exceed the amount actually paid by the User to the Developer as
-subscription fees during the twelve (12) months preceding the event giving rise to the claim, or one
-hundred US dollars (USD $100.00), whichever is less. This limitation will not apply to the extent
-applicable law does not permit its exclusion, including cases of willful misconduct, gross
-negligence, or bodily harm, for which nothing in these Terms limits the Developer's liability.
-
-### 15. Indemnification
-
-The User agrees to indemnify, defend, and hold harmless the Developer, its collaborators, and
-suppliers, from and against any claim, demand, damage, loss, or expense (including reasonable legal
-fees) arising from: (a) the User's breach of these Terms; (b) the User Content entered into the App,
-including third-party claims relating to that third party's personal data recorded by the User
-without appropriate consent; or (c) the User's misuse of the App in violation of applicable law or
-third-party rights.
-
-### 16. Third-party services
-
-Cercano integrates certain third-party services for specific functions, in particular
-**Google Play Billing** (payment processing) and **RevenueCat** (technical subscription-entitlement
-management). Use of these services is additionally subject to each provider's own terms and privacy
-policies, which the Developer recommends the User review: Google Play
-(<https://play.google/intl/en/play-terms/>) and RevenueCat
-(<https://www.revenuecat.com/privacy>). The Developer does not control and is not responsible for
-the practices, availability, or policy changes of these third parties.
-
-### 17. Minors and third-party content
-
-Cercano is not specifically directed at minors and is not designed to collect information about
-minors beyond what the User — being an adult, or having the appropriate consent under Section 3 —
-voluntarily chooses to enter about third parties (for example, a minor child's or relative's
-birthday, as part of User Content). The User is responsible for having an appropriate legal basis
-to enter such information under the data-protection regulations applicable in their jurisdiction.
-
-### 18. Governing law and jurisdiction
-
-These Terms are governed by and construed in accordance with the laws of the United Mexican States,
-without prejudice to any non-waivable consumer-protection rules that, under applicable
-conflict-of-laws principles, may apply in the User's country of habitual residence when the User
-qualifies as a consumer under that country's law. Any dispute arising in connection with these
-Terms that cannot be resolved amicably between the parties will be submitted to the competent courts
-of Mexico, without prejudice to the right of a User who is a consumer residing in Mexico to seek
-resolution of consumer disputes before the Federal Consumer Protection Agency (Procuraduría Federal
-del Consumidor, PROFECO), in accordance with Mexico's Federal Consumer Protection Law.
-
-### 19. Severability
-
-If any provision of these Terms is held invalid, illegal, or unenforceable by a competent court,
-that provision will be deemed severed from the remainder of these Terms, without affecting the
-validity and enforceability of the remaining provisions, which will remain in full force and effect.
-
-### 20. Entire agreement
-
-These Terms, together with the Cercano Privacy Policy, constitute the entire agreement between the
-User and the Developer regarding use of the App, and supersede any prior agreement or understanding,
-oral or written, relating to that subject matter.
-
-### 21. Contact
-
-For any question, comment, or request related to these Terms, you can write to:
 **swisdomgames@gmail.com**
